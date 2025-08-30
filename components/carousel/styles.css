@@ -1,0 +1,40 @@
+/* Change these numbers to control carousel */
+:root {
+  --carousel-scale: 3.3; /* 1 = normal, 0.5 = half size, 2 = double size */
+}
+
+.carouselImg {
+  height: calc(7.75rem * var(--carousel-scale));
+  max-width: calc(14rem * var(--carousel-scale));
+  min-width: calc(5rem * var(--carousel-scale));
+  width: auto;
+  object-fit: cover;
+  object-position: center;
+  margin-right: calc(0.5rem * var(--carousel-scale));
+}
+
+.carouselImg:last-of-type {
+  margin-right: 0;
+}
+
+.innerr, .wrapperr {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: auto;
+}
+
+.wrapperr {
+  display: flex;
+}
+
+.bannersection {
+  display: flex;
+  animation: swipe var(--speed) linear infinite backwards;
+  align-items: center;
+}
+
+@keyframes swipe {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}

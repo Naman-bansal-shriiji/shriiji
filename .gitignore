@@ -1,0 +1,39 @@
+node_modules
+.next/
+node_modules/
+.DS_Store
+
+# macOS system files
+.DS_Store
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+
+
+# Next.js build output
+.next/
+out/
+
+# Logs
+logs/
+*.log
+yarn-debug.log*
+yarn-error.log*
+
+# Optional IDE/editor settings
+.vscode/
+.idea/
+
+# Typescript cache
+*.tsbuildinfo
+
+# Production build
+dist/
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
